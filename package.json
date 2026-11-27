@@ -1,0 +1,17 @@
+{
+  "name": "aula8-implantacao-vercel",
+  "version": "1.0.0",
+  "description": "Exemplo de Implantacao de API Node.js/Express na Vercel com Variaveis de Ambiente",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "nodemon api/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
